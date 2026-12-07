@@ -31,7 +31,7 @@
 I am a **Smart Systems Developer** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Samarkand, Uzbekistan, building modern web/mobile interfaces, asynchronous Telegram bots, cloud infrastructure, and hardware-integrated IoT prototypes.
 
 - 🎓 Studying Software Engineering at **School 21 (Samarkand)**
-- 🚀 Co-Founder & CTO at **Baito** (*Intellex MCHJ*) & Technical Manager at **INTELLEX Group**
+- 🚀 Co-Founder & CTO at **Baito** — leading technical architecture, product delivery, and engineering operations
 - 💻 Building web & mobile frontends (**React, Next.js, Flutter**), asynchronous Telegram bots (**Python / Aiogram / Telethon**), and **IoT** prototypes (**ESP32 / Arduino**)
 - ☁️ Managing Linux servers, CI/CD pipelines (**GitHub Actions, GitLab CI**), **Docker** containers, and cloud infrastructure (**AWS / Alibaba Cloud**)
 - 📫 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-@skddevops-blue?style=flat&logo=telegram&logoColor=white)](https://t.me/skddevops)
@@ -83,6 +83,7 @@ I am a **Smart Systems Developer** <img src="https://media.giphy.com/media/WUlpl
 </div>
 
 ---
+
 ### 🧠 Engineering Mindset & Soft Skills :
 
 ```javascript
@@ -92,3 +93,14 @@ const smartSystemsEngineer = {
     problemSolving: ["Low-Level C & Algorithms (School 21)", "Root-Cause Debugging", "System Optimization"],
     operations: ["Dockerized Deployments", "CI/CD & Cloud Infrastructure", "Agile Delivery"]
 };
+
+📈 My GitHub Stats
+🏆 GitHub Achievements
+📊 Core Stack Focus
+💻 Engineering & Systems Breakdown:
+React / Next.js          ████████████████████   90%
+Python (Telegram Bots)   ██████████████████     85%
+Linux / Docker / Cloud   ████████████████       80%
+C / SQL                  ███████████████        75%
+Flutter (Mobile UI)      ██████████████         70%
+ESP32 / Arduino (IoT)    █████████████          65%
