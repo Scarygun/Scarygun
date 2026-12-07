@@ -5,7 +5,6 @@
 
   <div id="badges" align="center">
     <a target="_blank" href="https://t.me/skddevops">
-    <a target="_blank" href="https://t.me/skd_staff">
       <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
     </a>
     <a target="_blank" href="https://www.linkedin.com/in/ozodbek-salimov-676814321/">
@@ -35,7 +34,7 @@ I am a **Smart Systems Developer** <img src="https://media.giphy.com/media/WUlpl
 - 🚀 Co-Founder & CTO at **Baito** (*Intellex MCHJ*) & Technical Manager at **INTELLEX Group**
 - 💻 Building web & mobile frontends (**React, Next.js, Flutter**), asynchronous Telegram bots (**Python / Aiogram / Telethon**), and **IoT** prototypes (**ESP32 / Arduino**)
 - ☁️ Managing Linux servers, CI/CD pipelines (**GitHub Actions, GitLab CI**), **Docker** containers, and cloud infrastructure (**AWS / Alibaba Cloud**)
-- 📫 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-@Scarygun99-blue?style=flat&logo=telegram&logoColor=white)](https://t.me/Scarygun99)
+- 📫 How to reach me: [![Telegram Badge](https://img.shields.io/badge/-@skddevops-blue?style=flat&logo=telegram&logoColor=white)](https://t.me/skddevops)
 
 ---
 
