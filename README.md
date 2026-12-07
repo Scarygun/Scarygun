@@ -1,19 +1,12 @@
 <div align="center">
-  <h1>
-    <img src="[https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=36&duration=3000&pause=1000&color=FADD92&center=true&vCenter=true&width=650&lines=Hey+there](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=36&duration=3000&pause=1000&color=FADD92&center=true&vCenter=true&width=650&lines=Hey+there)!+👋;I'm+Ozodbek+Salimov;Smart+Systems+Developer!;Frontend+%7C+Bots+%7C+DevOps+%7C+IoT" alt="Typing SVG" />
-  </h1>
 
-  <p>
-    <a target="_blank" href="[https://t.me/skddevops](https://t.me/skddevops)">
-      <img src="[https://img.shields.io/badge/Telegram-@skddevops-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-@skddevops-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)" alt="Telegram"/>
-    </a>
-    <a target="_blank" href="[https://www.linkedin.com/in/ozodbek-salimov-676814321/](https://www.linkedin.com/in/ozodbek-salimov-676814321/)">
-      <img src="[https://img.shields.io/badge/LinkedIn-Ozodbek_Salimov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Ozodbek_Salimov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn"/>
-    </a>
-    <a target="_blank" href="[https://github.com/Scarygun](https://github.com/Scarygun)">
-      <img src="[https://img.shields.io/badge/GitHub-Scarygun-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Scarygun-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub"/>
-    </a>
-  </p>
+# 👋 Hey there! I'm Ozodbek Salimov
+### Smart Systems Developer | Frontend • Bots • DevOps • IoT
+
+[![Telegram](https://img.shields.io/badge/Telegram-@skddevops-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/skddevops)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ozodbek_Salimov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozodbek-salimov-676814321/)
+[![GitHub](https://img.shields.io/badge/GitHub-Scarygun-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Scarygun)
+
 </div>
 
 ---
