@@ -83,10 +83,7 @@ I am a **Smart Systems Developer** <img src="https://media.giphy.com/media/WUlpl
 </div>
 
 ---
-
 ### 🧠 Engineering Mindset & Soft Skills :
-
-<div align="center">
 
 ```javascript
 const smartSystemsEngineer = {
