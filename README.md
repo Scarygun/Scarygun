@@ -4,10 +4,11 @@
   </div>
 
   <div id="badges" align="center">
-    <a target="_blank" href="https://t.me/Scarygun99">
+    <a target="_blank" href="https://t.me/skddevops">
+    <a target="_blank" href="https://t.me/skd_staff">
       <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge"/>
     </a>
-    <a target="_blank" href="https://www.linkedin.com/in/ozodbek-salimov/">
+    <a target="_blank" href="https://www.linkedin.com/in/ozodbek-salimov-676814321/">
       <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
     </a>
     <a target="_blank" href="https://github.com/Scarygun">
